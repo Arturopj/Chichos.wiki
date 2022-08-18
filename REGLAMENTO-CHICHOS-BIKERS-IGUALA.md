@@ -41,3 +41,5 @@
 **Ø Las propuestas de las rodadas  se deberán notificar con un día de anticipación al administrador del grupo para que sean aceptadas y publicadas al grupo en general**
 
 **Ø Todas las salidas serán a través de anuncio oficial y será abierta a propuesta de los compañeros e igual podrán ser 2 rutas (larga y corta ) mismo día..**
+
+**Ø CASCO OBLIGATORIO
